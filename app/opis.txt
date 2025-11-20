@@ -1,0 +1,25 @@
+Opis klas:
+
+MainActivity.java
+Główna aktywność aplikacji. Zarządza Navigation Drawerem, obsługuje wybór elementów menu i przełącza między fragmentami.
+
+HomeFragment.java
+Fragment wyświetlany jako ekran główny aplikacji. Zawiera podstawowy widok startowy.
+
+ProfileFragment.java
+Fragment prezentujący ekran profilu użytkownika. Wyświetlany po wybraniu opcji „Profil”.
+
+SettingsFragment.java
+Fragment odpowiedzialny za wyświetlanie ekranu ustawień. Aktywowany z menu bocznego.
+
+
+Opis layoutów:
+
+activity_main.xml
+Główny layout aplikacji — zawiera DrawerLayout, NavigationView i kontener na fragmenty.
+
+activity_main_drawer.xml
+Plik menu Navigation Drawera — definiuje opcje: Strona główna, Profil, Ustawienia.
+
+fragment_home.xml / fragment_profile.xml / fragment_settings.xml
+Layouty odpowiadające poszczególnym fragmentom.
